@@ -32,7 +32,7 @@ date: 2023-09-06
 						<div class="card-header" align="center">Compétitions</div>
 						<div class="card-body">
 							<img src="./../img/competitions/chessboard_clock.jpg" alt="Echiquier et pendule">
-							<p class="card-text" align="center">Retrouvez tous les informations</p>
+							<p class="card-text" align="center">Retrouvez toutes les informations</p>
 						</div>
 					</div>
 				</div>
